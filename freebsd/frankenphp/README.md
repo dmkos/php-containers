@@ -25,6 +25,9 @@ fewer combinations along with PHP versions at the beginning. I recommend
     * [`8.5.14-frankenphp-1.14.2-builder-freebsd14.5`, `8.5-frankenphp-1.14-builder-freebsd14`, `8.5-frankenphp-builder-freebsd`,                           `8-frankenphp-builder-freebsd`, `frankenphp-1.14.2-builder-php8.5.14-freebsd14.5`, `frankenphp-1.14-builder-php8.5-freebsd14`, `frankenphp-1-builder-php8-freebsd`,                                `frankenphp-builder-php8.5-freebsd`, `frankenphp-builder-freebsd`](./variations/8.5-14.5/builder.containerfile) - FreeBSD 14 builder image
 
 > [!warning]
+> After the release of PHP 8.6.2, default tags will refer to PHP 8.6, which may break backward compatibility. Please plan an upgrade or use a more specific tag.
+
+> [!warning]
 > Since PHP 8.5.4, the default tags are for FreeBSD 15, which can break backward compatibility. Please upgrade or use a more specific tag.
 
 > [!warning]

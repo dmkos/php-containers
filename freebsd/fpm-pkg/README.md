@@ -22,6 +22,9 @@ For historical reasons I decided to keep tags like `8.4.12-fpm-freebsd14.3-pkg`
 indicating PHP version at build time but you should avoid using it.
 
 > [!warning]
+> After the release of PHP 8.6.2, default tags will refer to PHP 8.6, which may break backward compatibility. Please plan an upgrade or use a more specific tag.
+
+> [!warning]
 > Since PHP 8.5.4, the default tags are for FreeBSD 15, which can break backward compatibility. Please upgrade or use a more specific tag.
 
 > [!warning]

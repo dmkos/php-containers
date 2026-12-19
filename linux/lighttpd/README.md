@@ -26,6 +26,9 @@ indicating Lighttpd versions. I suggest using a tag like `8.4-lighttpd` or `8.4-
     * [`8.5.14-lighttpd-1.4.85-alpine`,    `8.5.14-lighttpd-1.4-alpine`,    `8.5.14-lighttpd-alpine`,    `8.5-lighttpd-1.4-alpine`,    `8.5-lighttpd-alpine`,    `8-lighttpd-alpine`,    `lighttpd-alpine`   ](./variations/8.5/alpine/Dockerfile) - unprivileged Alpine-based image
     * [`8.5.14-lighttpd-1.4.85-s6-alpine`, `8.5.14-lighttpd-1.4-s6-alpine`, `8.5.14-lighttpd-s6-alpine`, `8.5-lighttpd-1.4-s6-alpine`, `8.5-lighttpd-s6-alpine`, `8-lighttpd-s6-alpine`, `lighttpd-s6-alpine`](./variations/8.5/alpine/s6.dockerfile) - s6-overlay Alpine-based image
 
+> [!warning]
+> After the release of PHP 8.6.2, default tags will refer to PHP 8.6, which may break backward compatibility. Please plan an upgrade or use a more specific tag.
+
 Images can be found on GitHub and Docker Hub:
 
 * [GitHub](https://github.com/dmkos/php-containers/pkgs/container/php): `ghcr.io/dmkos/php`
